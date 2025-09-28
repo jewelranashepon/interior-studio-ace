@@ -38,7 +38,7 @@ export default function HomePage() {
       <TestimonialsSection />
       <FAQSection />
       <BlogSection />
-      <ContactSection />
+      {/* <ContactSection /> */}
       <Footer />
     </motion.main>
   )

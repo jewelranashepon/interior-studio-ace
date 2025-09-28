@@ -102,7 +102,7 @@ export function Header() {
             ].map((item, index) => (
               <motion.a
                 key={item.name}
-                href={`#${item.name.toLowerCase()}`}
+                href={`${item.name.toLowerCase()}`}
                 className="relative px-4 py-3 text-gray-700 hover:text-gray-900 font-medium rounded-xl transition-all duration-300 group overflow-hidden"
                 whileHover={{ scale: 1.05 }}
                 initial={{ opacity: 0, y: -20 }}
