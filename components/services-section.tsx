@@ -26,8 +26,7 @@ export function ServicesSection() {
       color: "from-rose-500 to-pink-500",
       bgGradient: "from-rose-50 to-pink-50",
       accentColor: "bg-rose-500",
-      image:
-        "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      image: "image1.jpg",
     },
     {
       icon: Building,
@@ -38,8 +37,7 @@ export function ServicesSection() {
       color: "from-blue-500 to-cyan-500",
       bgGradient: "from-blue-50 to-cyan-50",
       accentColor: "bg-blue-500",
-      image:
-        "https://images.pexels.com/photos/1571463/pexels-photo-1571463.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      image: "image2.jpg",
     },
     {
       icon: Palette,
@@ -50,8 +48,7 @@ export function ServicesSection() {
       color: "from-purple-500 to-indigo-500",
       bgGradient: "from-purple-50 to-indigo-50",
       accentColor: "bg-purple-500",
-      image:
-        "https://images.pexels.com/photos/1457842/pexels-photo-1457842.jpeg?auto=compress&cs=tinysrgb&w=800&h=800&fit=crop",
+      image: "image3.jpg",
     },
     {
       icon: Lightbulb,
@@ -62,8 +59,7 @@ export function ServicesSection() {
       color: "from-amber-500 to-orange-500",
       bgGradient: "from-amber-50 to-orange-50",
       accentColor: "bg-amber-500",
-      image:
-        "https://images.pexels.com/photos/1374125/pexels-photo-1374125.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      image: "image4.jpg",
     },
     {
       icon: Sofa,
@@ -74,8 +70,7 @@ export function ServicesSection() {
       color: "from-emerald-500 to-green-500",
       bgGradient: "from-emerald-50 to-green-50",
       accentColor: "bg-emerald-500",
-      image:
-        "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      image: "image5.jpg",
     },
     {
       icon: ChefHat,
@@ -86,8 +81,7 @@ export function ServicesSection() {
       color: "from-teal-500 to-cyan-500",
       bgGradient: "from-teal-50 to-cyan-50",
       accentColor: "bg-teal-500",
-      image:
-        "https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      image: "image6.jpg",
     },
   ];
 
@@ -116,13 +110,11 @@ export function ServicesSection() {
   return (
     <section
       id="services"
-      className="relative overflow-hidden bg-gradient-to-br from-slate-50 to-blue-50/30 py-20"
+      className="relative overflow-hidden py-20"
     >
       {/* Background decorative elements */}
-      <div className="absolute top-0 right-0 w-72 h-72 bg-rose-100/40 rounded-full -translate-y-36 translate-x-36 blur-3xl"></div>
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-100/40 rounded-full translate-y-48 -translate-x-48 blur-3xl"></div>
 
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
         <motion.div
           variants={sectionFade}
@@ -131,35 +123,12 @@ export function ServicesSection() {
           viewport={{ once: true, margin: "-100px" }}
           className="text-center max-w-3xl mx-auto mb-16"
         >
-          <motion.div
-            className="inline-flex items-center justify-center mb-5"
-            whileHover={{ scale: 1.05 }}
-            transition={{ type: "spring", stiffness: 400, damping: 10 }}
-          >
-            <Badge className="px-5 py-2.5 rounded-full text-white bg-gradient-to-r from-fuchsia-600 via-rose-500 to-orange-500 shadow-md">
-              <Sparkles className="h-4 w-4 mr-2" />
-              Our Services
-            </Badge>
-          </motion.div>
-
           <motion.h2
             className="font-bold text-4xl md:text-5xl text-slate-900 mb-6 leading-tight"
             variants={sectionFade}
           >
-            Beautiful, Functional{" "}
-            <span className="bg-gradient-to-r from-fuchsia-600 to-orange-500 bg-clip-text text-transparent">
-              Interiors
-            </span>
+            Our Interior Design Services
           </motion.h2>
-
-          <motion.p
-            className="text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto"
-            variants={sectionFade}
-          >
-            From concept to completion, we deliver cohesive design
-            systems—color, light, furniture, and flow—that elevate how you live
-            and work.
-          </motion.p>
         </motion.div>
 
         {/* Service cards */}
@@ -261,7 +230,7 @@ export function ServicesSection() {
         </motion.div>
 
         {/* CTA footer */}
-        <motion.div
+        {/* <motion.div
           variants={sectionFade}
           initial="hidden"
           whileInView="show"
@@ -287,7 +256,7 @@ export function ServicesSection() {
               </Button>
             </motion.div>
           </div>
-        </motion.div>
+        </motion.div> */}
       </div>
     </section>
   );

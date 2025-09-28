@@ -14,6 +14,8 @@ import { FAQSection } from "@/components/faq-section"
 import { BlogSection } from "@/components/blog-section"
 import { ContactSection } from "@/components/contact-section"
 import { Footer } from "@/components/footer"
+import WhyChooseUs from "@/components/WhyChooseUs"
+import WhyChooseOurCompany from "@/components/WhyChooseOurCompany"
 
 export default function HomePage() {
   return (
@@ -25,7 +27,9 @@ export default function HomePage() {
     >
       <Header />
       <HeroSection />
-      <AboutSection />
+      <WhyChooseUs />
+      <WhyChooseOurCompany />
+      {/* <AboutSection /> */}
       <ServicesSection />
       <ProcessSection />
       <PortfolioSection />

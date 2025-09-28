@@ -11,8 +11,7 @@ export function PortfolioSection() {
     {
       title: "Modern Living Room",
       category: "Residential",
-      image:
-        "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      image: "image7.jpg",
       description:
         "A contemporary living space featuring clean lines and natural materials.",
       color: "from-rose-500 to-pink-500",
@@ -23,8 +22,7 @@ export function PortfolioSection() {
     {
       title: "Luxury Bedroom Suite",
       category: "Residential",
-      image:
-        "https://images.pexels.com/photos/1457842/pexels-photo-1457842.jpeg?auto=compress&cs=tinysrgb&w=800&h=800&fit=crop",
+      image: "image8.jpg",
       description:
         "Elegant bedroom design with premium finishes and comfortable luxury.",
       color: "from-blue-500 to-cyan-500",
@@ -35,8 +33,7 @@ export function PortfolioSection() {
     {
       title: "Corporate Office",
       category: "Commercial",
-      image:
-        "https://images.pexels.com/photos/1571463/pexels-photo-1571463.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      image: "image9.jpg",
       description:
         "Professional workspace designed for productivity and collaboration.",
       color: "from-purple-500 to-indigo-500",
@@ -47,8 +44,7 @@ export function PortfolioSection() {
     {
       title: "Gourmet Kitchen",
       category: "Kitchen",
-      image:
-        "https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      image: "image10.jpg",
       description:
         "Functional kitchen design with high-end appliances and storage solutions.",
       color: "from-orange-500 to-red-500",
@@ -59,8 +55,7 @@ export function PortfolioSection() {
     {
       title: "Spa Bathroom",
       category: "Bathroom",
-      image:
-        "https://images.pexels.com/photos/7080407/pexels-photo-7080407.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      image: "image11.jpg",
       description:
         "Luxurious bathroom retreat with spa-like amenities and finishes.",
       color: "from-green-500 to-emerald-500",
@@ -71,8 +66,7 @@ export function PortfolioSection() {
     {
       title: "Restaurant Interior",
       category: "Commercial",
-      image:
-        "https://images.pexels.com/photos/941861/pexels-photo-941861.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      image: "image12.jpg",
       description:
         "Inviting restaurant space that enhances the dining experience.",
       color: "from-teal-500 to-blue-500",
